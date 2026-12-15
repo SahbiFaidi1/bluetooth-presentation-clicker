@@ -11,6 +11,17 @@
 </p>
 
 <p align="center">
+  <img src="https://img.shields.io/badge/iPhone-iOS%2017%2B-black?logo=apple" alt="iPhone, iOS 17+">
+  <img src="https://img.shields.io/badge/Mac-macOS%2014%2B-black?logo=apple" alt="Mac, macOS 14+">
+  <img src="https://img.shields.io/badge/Android%20%2F%20Windows-not%20supported-lightgrey" alt="Android and Windows not supported">
+</p>
+
+> [!IMPORTANT]
+> **Apple only: iPhone + Mac.** Clicker needs an **iPhone** (iOS 17 or later) as the remote
+> and a **Mac** (macOS 14 or later) running the presentation. Android phones, Windows and
+> Linux computers are not supported, and there are no plans to add them.
+
+<p align="center">
   <img src="docs/screenshot.png" width="300" alt="The Clicker app on iPhone">
 </p>
 
@@ -52,8 +63,13 @@ accepts the iPhone you paired first.
 
 ## Setup
 
-You need a Mac with macOS 14 or later, Xcode, and an iPhone with iOS 17 or later.
-A free Apple ID is enough.
+**Requirements (Apple devices only):**
+
+- An **iPhone** with iOS 17 or later (Android phones won't work)
+- A **Mac** with macOS 14 or later (Windows and Linux won't work)
+- **Xcode** on the Mac, and a free Apple ID
+
+The app isn't on the App Store, so you build and install it yourself with Xcode (steps below).
 
 ### 1. Mac app
 
@@ -116,3 +132,5 @@ docs/           icon and screenshot for this page
 
 - PowerPoint's video play/pause shortcut (Ctrl+P) hasn't been tested.
 - Bluetooth range is about 10 m.
+- Apple devices only: iPhone as the remote, Mac as the computer. No Android, Windows or Linux.
+- Not on the App Store: you install it from source with Xcode.
